@@ -1,0 +1,7 @@
+{
+  "name": "FutureSelf AI (Korean)",
+  "description": "30문항으로 기질과 진로를 분석하고 AI로 미래의 나를 만나는 Hero's Journey",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
